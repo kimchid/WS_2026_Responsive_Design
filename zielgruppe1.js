@@ -72,7 +72,7 @@
       return;
     }
     const x = t.closest('[data-ext]');
-    if (x) { e.preventDefault(); toast('Prototyp: Weiter zu ' + x.dataset.ext + ' (externe Seite)'); return; }
+  
     const l = t.closest('[data-lang]'); if (l) { toast('Auswahl: ' + l.textContent); close(); return; }
     const c = t.closest('[data-cc]'); if (c) { $('#cookie').classList.remove('on'); try { localStorage.setItem('cc', '1'); } catch (_) {} }
     const s = t.closest('[data-sug]'); if (s) { $('#q').value = s.textContent; toast('Suchergebnisse (externe Seite)'); close(); }
@@ -143,8 +143,4 @@
     $('#nlsend use').setAttribute('href', '#i-check');
     m.textContent = 'Danke, wir haben Ihnen eine Bestätigung gesendet.';
   });
-
-  /* Cookie-Hinweis: nach 1 s, bis entschieden */
-  let decided = false; try { decided = !!localStorage.getItem('cc'); } catch (_) {}
-  if (!decided) setTimeout(() => $('#cookie').classList.add('on'), 1000);
 })();

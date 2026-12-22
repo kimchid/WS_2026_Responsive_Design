@@ -29,7 +29,8 @@ function render(data) {
     box.innerHTML = get(box.dataset.slides).map((n, i) => {
       const img = `<img class="${i ? '' : 'on'}" src="images/${n}.jpg" alt="Calm Triangle">`;
       // Smartphone bekommt im Hero einen eigenen Hochformat-Ausschnitt
-      return hero ? `<picture><source media="(max-width: 768px)" srcset="images/${n}-mobile.jpg">${img}</picture>` : img;
+      const m = data.hero.mobileImages?.[i] ?? `${n}-mobile`;
+      return hero ? `<picture><source media="(max-width: 768px)" srcset="images/${m}.jpg">${img}</picture>` : img;
     }).join('');
     const slides = box.querySelectorAll('img');
     let i = 0;

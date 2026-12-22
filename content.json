@@ -7,8 +7,14 @@
       "hero",
       "Hero_desktop_1_1",
       "Hero_desktop_1_2"
-    ]
-  },
+  ],
+    "mobileImages": [
+        "hero-mobile",
+        "Hero_mobile_1_1",
+        "Hero_mobile_1_2"
+]
+  
+},
   "intro": {
     "eyebrow": "Form trifft Raum",
     "title": "Form folgt Ruhe.<br>Ein Objekt mit Haltung.",

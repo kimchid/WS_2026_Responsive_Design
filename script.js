@@ -104,3 +104,11 @@ addEventListener('pointerdown', e => {
   el.classList.add('tap');
   setTimeout(() => el.classList.remove('tap'), 700);
 });
+
+// Jeder Text blendet einzeln ein, sobald er selbst im Bild ist (wichtig am Handy)
+const texts = $$('.center > .kicker, .center > h2, .center > p, .info > p, .info > h3, .banner > .kicker, .banner > h2');
+$$('section.reveal').forEach(s => { observer.unobserve(s); s.classList.remove('reveal'); });
+const textObserver = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('visible'); textObserver.unobserve(e.target); }
+}), { rootMargin: '0px 0px -15% 0px' });
+texts.forEach(el => { el.classList.add('reveal'); textObserver.observe(el); });

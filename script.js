@@ -87,3 +87,17 @@ big.onclick = e => {
   }
 };
 $('#zoom-close').onclick = () => zoom.close();
+
+// Icons und Ritual-Linien starten erst, wenn sie selbst sichtbar sind
+const starter = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); starter.unobserve(e.target); }
+}), { threshold: 0.6 });
+$$('.feature, .steps li').forEach(el => starter.observe(el));
+
+// Smartphone: dieselben Effekte wie beim Hover, kurz beim Antippen
+addEventListener('pointerdown', e => {
+  const el = e.pointerType !== 'mouse' && e.target.closest('.btn, .gallery, #next, .swatch, #form button, footer a, .trio img');
+  if (!el) return;
+  el.classList.add('tap');
+  setTimeout(() => el.classList.remove('tap'), 700);
+});

@@ -1,7 +1,7 @@
 {
   "hero": {
-    "eyebrow": "Neu – Home Fragrance",
-    "title": "Prada <br>Calm Triangle",
+    "eyebrow": "Neu – FABRIC Fragrance",
+    "title": "Prada <br>Calm Triangle SPRAY",
     "cta": "Jetzt entdecken",
     "images": [
       "hero",
@@ -16,61 +16,61 @@
   
 },
   "intro": {
-    "eyebrow": "Form trifft Raum",
-    "title": "Form folgt Ruhe.<br>Ein Objekt mit Haltung.",
-    "text": "Der Prada Calm Triangle ist ein Raumduft-Objekt mit klarer Architektur: zurückhaltend in der Präsenz, präzise im Design."
+    "eyebrow": "Leise. Klar. Im Stoff.",
+    "title": "FORM TRIFFT STOFF.<br>DER DUFT, DEN DU TRÄGST.",
+    "text": "Der Prada Calm Triangle Spray ist ein Textilduft mit klarer Architektur: zurückhaltend in der Präsenz, präzise im Design. Ein Flakon in Pyramidenform, der Kleidung einen leisen Duft gibt, für alle."
   },
   "features": [
     {
       "icon": "△",
       "title": "Geometrie der Ruhe",
-      "text": "Vier Flächen, sechs Kanten, vier Ecken: Der Tetraeder steht stabil und ordnet den Raum."
+      "text": "Vier Flächen, sechs Kanten, vier Ecken: Der Flakon steht stabil und liegt ruhig in der Hand."
     },
     {
       "icon": "♢",
       "title": "Duft mit drei Ebenen",
-      "text": "Bergamotte, Iris, weißer Moschus und Zedernholz bilden eine klare, zurückhaltende Komposition."
+      "text": "Bergamotte, Iris, weißer Moschus und Zedernholz bilden eine klare Komposition, die leise im Stoff bleibt."
     },
     {
       "icon": "◇",
-      "title": "Material mit Anspruch",
-      "text": "Mattschwarze Keramik, von Hand veredelt, mit silbernem Logo-Detail."
+      "title": "Unisex",
+      "text": "Ein Duft für Kleidung kennt kein Geschlecht. Calm Triangle Spray gehört in jede Garderobe."
     }
   ],
   "story": {
     "eyebrow": "Form. Duft. Balance.",
-    "title": "Die Form der Ruhe",
-    "text": "Ganz ohne offene Flamme oder Kabel verströmt der Calm Triangle seinen Duft kontinuierlich und unaufdringlich. Ob auf dem Regal, dem Sideboard oder dem Tisch – er ordnet den Raum optisch wie atmosphärisch, ohne sich in den Vordergrund zu drängen.",
+    "title": "RUHE IM STOFF",
+    "text": "Ein feiner Sprühnebel, gemacht für Textilien: Der Calm Triangle Spray gibt Hemd, Sakko, Mantel und Schal einen leisen Duft, der sich im Stoff entfaltet. Ob im Schrank, vor dem Spiegel oder auf dem Weg aus dem Haus, er begleitet die Kleidung, ohne sich in den Vordergrund zu drängen.",
     "images": [
       "produktbild_1",
       "produktbild_1_3",
       "produktbild_1_4"
     ],
     "subtitle": "Ruhe durch Design",
-    "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Calm Triangle schafft Raum für das Wesentliche."
+    "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Mattschwarzes Glas, silberner Sprühkopf an der Spitze und ein silbernes Dreieck auf einer Fläche: Calm Triangle Spray bleibt auch auf der Kommode ein Objekt."
   },
   "ritual": {
-    "eyebrow": "Ein Moment. Jeden Tag.",
+    "eyebrow": "EIN MOMENT. VOR JEDEM AUFBRUCH.",
     "title": "Das Ritual der Ruhe",
     "steps": [
       {
-        "title": "Platzieren",
-        "text": "Einen Ort wählen, an dem die Form wirken kann."
+        "title": "Sprühen",
+        "text": "Aus kurzem Abstand gleichmäßig auf den Stoff sprühen."
       },
       {
-        "title": "Belassen",
-        "text": "Der Duft entfaltet sich."
+        "title": "Trocknen lassen",
+        "text": "Der Duft entfaltet sich im Stoff."
       },
       {
-        "title": "Ankommen",
-        "text": "Durchatmen und den Raum wirken lassen."
+        "title": "Tragen",
+        "text": "Anziehen und die Ruhe mitnehmen."
       }
     ]
   },
   "product": {
-    "name": "Raumduft aus Keramik – Calm Triangle",
+    "name": "Textilspray im Glasflakon - CALM TRIANGLE SPRAY",
     "tax": "inkl. MwSt., Versand und Rückgabe kostenlos",
-    "specs": "12 cm hoch · 400 g · bis zu 24 Wochen Duft",
+    "specs": "50 ml · 10 cm hoch · bis zu 400 Anwendungen",
     "gallery": [
       "produkt",
       "produkt_1",
@@ -78,7 +78,7 @@
     ]
   },
   "banner": {
-    "title": "Geben Sie dem Raum eine ruhige Form.",
+    "title": "Geben Sie Ihrer Garderobe einen ruhigen Duft.",
     "cta": "Jetzt bestellen"
   }
 }

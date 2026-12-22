@@ -1,7 +1,7 @@
 {
   "hero": {
-    "eyebrow": "Neu – Home Fragrance",
-    "title": "Prada <br>Calm Triangle",
+    "eyebrow": "Neu – CAR Fragrance",
+    "title": "Prada <br>Calm Triangle DRIVE",
     "cta": "Jetzt entdecken",
     "images": [
       "hero",
@@ -16,61 +16,61 @@
   
 },
   "intro": {
-    "eyebrow": "Form trifft Raum",
-    "title": "Form folgt Ruhe.<br>Ein Objekt mit Haltung.",
-    "text": "Der Prada Calm Triangle ist ein Raumduft-Objekt mit klarer Architektur: zurückhaltend in der Präsenz, präzise im Design."
+    "eyebrow": "FORM TRIFFT WEG",
+    "title": "EINE RUHIGE FORM.<br>EAN JEDER STELLE.",
+    "text": "Der Prada Calm Triangle Drive ist ein Autoduft mit klarer Architektur: zurückhaltend in der Präsenz, präzise im Design. Eine winzige Pyramide mit Magnet, die dem Innenraum einen leisen Duft gibt."
   },
   "features": [
     {
       "icon": "△",
       "title": "Geometrie der Ruhe",
-      "text": "Vier Flächen, sechs Kanten, vier Ecken: Der Tetraeder steht stabil und ordnet den Raum."
+      "text": "Vier Flächen, sechs Kanten, vier Ecken: Der Tetraeder ist nur 2 cm groß und bleibt klar erkennbar."
     },
     {
       "icon": "♢",
       "title": "Duft mit drei Ebenen",
-      "text": "Bergamotte, Iris, weißer Moschus und Zedernholz bilden eine klare, zurückhaltende Komposition."
+      "text": "Bergamotte, Iris, weißer Moschus und Zedernholz bilden eine klare, zurückhaltende Komposition für jede Strecke."
     },
     {
       "icon": "◇",
-      "title": "Material mit Anspruch",
-      "text": "Mattschwarze Keramik, von Hand veredelt, mit silbernem Logo-Detail."
+      "title": "Magnet als Halterung",
+      "text": "Haftet an jeder magnetischen Fläche im Innenraum und lässt sich jederzeit versetzen."
     }
   ],
   "story": {
-    "eyebrow": "Form. Duft. Balance.",
-    "title": "Die Form der Ruhe",
-    "text": "Ganz ohne offene Flamme oder Kabel verströmt der Calm Triangle seinen Duft kontinuierlich und unaufdringlich. Ob auf dem Regal, dem Sideboard oder dem Tisch – er ordnet den Raum optisch wie atmosphärisch, ohne sich in den Vordergrund zu drängen.",
+    "eyebrow": "FORM. DUFT. WEG.",
+    "title": "RUHE AUF JEDER STRECKE",
+    "text": "Ganz ohne Clip und ohne Band haftet der Calm Triangle Drive per Magnet dort, wo der Innenraum es zulässt. Er verströmt seinen Duft unaufdringlich und begleitet jede Fahrt, ohne sich in den Vordergrund zu drängen.",
     "images": [
       "produktbild_1",
       "produktbild_1_3",
       "produktbild_1_4"
     ],
     "subtitle": "Ruhe durch Design",
-    "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Calm Triangle schafft Raum für das Wesentliche."
+    "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Mattschwarzer Duftkern, silbernes Dreieck und ein Magnet an der Unterseite: Calm Triangle Drive schafft Ruhe auf kleinstem Raum."
   },
   "ritual": {
-    "eyebrow": "Ein Moment. Jeden Tag.",
+    "eyebrow": "EIN MOMENT. AUF JEDER FAHRT.",
     "title": "Das Ritual der Ruhe",
     "steps": [
       {
-        "title": "Platzieren",
-        "text": "Einen Ort wählen, an dem die Form wirken kann."
+        "title": "Anhaften",
+        "text": "Eine magnetische Fläche wählen und die Pyramide aufsetzen."
       },
       {
-        "title": "Belassen",
-        "text": "Der Duft entfaltet sich."
+        "title": "Losfahren",
+        "text": "Der Duft entfaltet sich im Innenraum."
       },
       {
         "title": "Ankommen",
-        "text": "Durchatmen und den Raum wirken lassen."
+        "text": "Durchatmen und die Ruhe der Fahrt mitnehmen."
       }
     ]
   },
   "product": {
-    "name": "Raumduft aus Keramik – Calm Triangle",
+    "name": "Autoduft mit Magnet - CALM TRIANGLE DRIVE",
     "tax": "inkl. MwSt., Versand und Rückgabe kostenlos",
-    "specs": "12 cm hoch · 400 g · bis zu 24 Wochen Duft",
+    "specs": "2 cm hoch und breit · ca. 10 g · bis zu 24 Wochen Duft",
     "gallery": [
       "produkt",
       "produkt_1",
@@ -78,7 +78,7 @@
     ]
   },
   "banner": {
-    "title": "Geben Sie dem Raum eine ruhige Form.",
+    "title": "Geben Sie der Fahrt eine ruhige Form.",
     "cta": "Jetzt bestellen"
   }
 }

@@ -1,11 +1,11 @@
 const $ = s => document.querySelector(s);
 const $$ = s => document.querySelectorAll(s);
-const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const calm = false;
 let gallery = ['produkt', 'detail', 'wohnen'], index = 0;
 
 function render(data) {
-  const get = path => path.split('.').reduce((o, k) => o[k], data);
-  $$('[data-t]').forEach(el => el.innerHTML = get(el.dataset.t));
+  const get = path => path.split('.').reduce((o, k) => o?.[k], data);
+  $$('[data-t]').forEach(el => el.innerHTML = get(el.dataset.t) ?? el.innerHTML);
   gallery = data.product.gallery;
 
   // automatischer Bildwechsel (außer Produktgalerie)
@@ -25,7 +25,10 @@ function render(data) {
     }, 5000);
   });
 }
-render(CONTENT);
+fetch('content.json')
+  .then(response => response.json())
+  .then(render)
+  .catch(() => render({"hero": {"images": ["hero", "wohnen", "regal"]}, "story": {"images": ["regal", "wohnen", "atelier"]}, "product": {"gallery": ["produkt", "detail", "wohnen"]}}));
 
 function show(step) {
   index = (index + step + gallery.length) % gallery.length;
@@ -78,7 +81,7 @@ function openZoom(img) {
   zoom.showModal();
 }
 $('main').addEventListener('click', e => {
-  if (e.target.tagName === 'IMG') openZoom(e.target);
+  if (e.target.tagName === 'IMG' && !e.target.closest('.hero')) openZoom(e.target);
 });
 big.onclick = e => {
   const x = e.offsetX / big.width, y = e.offsetY / big.height;

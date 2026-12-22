@@ -12,7 +12,7 @@
    11. Footer
    12. Meldung und Scroll-Animation
    13. Responsive: Smartphone
-   14. Reduzierte Bewegung
+   
 */
 /* ==========================================
    1. Variablen
@@ -432,10 +432,6 @@ h2 {
   font-size: 1.3rem;
 }
 
-.price {
-  font-size: 1.1rem;
-  margin: 10px 0;
-}
 
 .specs {
   border-bottom: 1px solid var(--line);
@@ -713,6 +709,48 @@ nav.mobile {
 }
 
 
+/* Hero ohne Zoom */
+.hero .slides img,
+.hero .slides img.on {
+  transform: none;
+  transition: opacity 1.6s;
+  cursor: default;
+}
+
+/* Einblendung der Titel und Texte unter den Icons */
+.js .feature h3,
+.js .feature p,
+.js .steps h3,
+.js .steps p {
+  opacity: 0;
+  translate: 0 20px;
+  transition: opacity .9s, translate .9s var(--ease);
+}
+
+.js .in h3,
+.js .in p {
+  transition-delay: .2s;
+}
+
+.js .in:nth-child(2) h3,
+.js .in:nth-child(2) p {
+  transition-delay: .45s;
+}
+
+.js .in:nth-child(3) h3,
+.js .in:nth-child(3) p {
+  transition-delay: .7s;
+}
+
+.js .feature.in h3,
+.js .feature.in p,
+.js .steps li.in h3,
+.js .steps li.in p {
+  opacity: 1;
+  translate: none;
+}
+
+
 /* Bild-Zoom */
 main img {
   cursor: zoom-in;
@@ -807,20 +845,4 @@ main img {
 }
 
 
-/* ==========================================
-   14. Reduzierte Bewegung
-   ========================================== */
 
-@media(prefers-reduced-motion:reduce) {
-  * {
-    animation: none!important;
-    transition: none!important;
-  }
-  html {
-    scroll-behavior: auto;
-  }
-  .js .reveal {
-    opacity: 1;
-    translate: none;
-  }
-}

@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "eyebrow": "Neu – Home Fragrance",
+    "title": "Prada <br>Calm Triangle",
+    "cta": "Jetzt entdecken",
+    "images": [
+      "hero",
+      "Hero_desktop_1_1",
+      "Hero_desktop_1_2"
+  ],
+    "mobileImages": [
+        "hero-mobile",
+        "Hero_mobile_1_1",
+        "Hero_mobile_1_2"
+]
+  
+},
+  "intro": {
+    "eyebrow": "Form trifft Raum",
+    "title": "Form folgt Ruhe.<br>Ein Objekt mit Haltung.",
+    "text": "Der Prada Calm Triangle ist ein Raumduft-Objekt mit klarer Architektur: zurückhaltend in der Präsenz, präzise im Design."
+  },
+  "features": [
+    {
+      "icon": "△",
+      "title": "Geometrie der Ruhe",
+      "text": "Vier Flächen, sechs Kanten, vier Ecken: Der Tetraeder steht stabil und ordnet den Raum."
+    },
+    {
+      "icon": "♢",
+      "title": "Duft mit drei Ebenen",
+      "text": "Bergamotte, Iris, weißer Moschus und Zedernholz bilden eine klare, zurückhaltende Komposition."
+    },
+    {
+      "icon": "◇",
+      "title": "Material mit Anspruch",
+      "text": "Mattschwarze Keramik, von Hand veredelt, mit silbernem Logo-Detail."
+    }
+  ],
+  "story": {
+    "eyebrow": "Form. Duft. Balance.",
+    "title": "Die Form der Ruhe",
+    "text": "Ganz ohne offene Flamme oder Kabel verströmt der Calm Triangle seinen Duft kontinuierlich und unaufdringlich. Ob auf dem Regal, dem Sideboard oder dem Tisch – er ordnet den Raum optisch wie atmosphärisch, ohne sich in den Vordergrund zu drängen.",
+    "images": [
+      "produktbild_1",
+      "produktbild_1_3",
+      "produktbild_1_4"
+    ],
+    "subtitle": "Ruhe durch Design",
+    "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Calm Triangle schafft Raum für das Wesentliche."
+  },
+  "ritual": {
+    "eyebrow": "Ein Moment. Jeden Tag.",
+    "title": "Das Ritual der Ruhe",
+    "steps": [
+      {
+        "title": "Platzieren",
+        "text": "Einen Ort wählen, an dem die Form wirken kann."
+      },
+      {
+        "title": "Belassen",
+        "text": "Der Duft entfaltet sich."
+      },
+      {
+        "title": "Ankommen",
+        "text": "Durchatmen und den Raum wirken lassen."
+      }
+    ]
+  },
+  "product": {
+    "name": "Raumduft aus Keramik – Calm Triangle",
+    "tax": "inkl. MwSt., Versand und Rückgabe kostenlos",
+    "specs": "12 cm hoch · 400 g · bis zu 24 Wochen Duft",
+    "gallery": [
+      "produkt",
+      "produkt_1",
+      "Nahaufnahme_2"
+    ]
+  },
+  "banner": {
+    "title": "Geben Sie dem Raum eine ruhige Form.",
+    "cta": "Jetzt bestellen"
+  }
+}

@@ -5,8 +5,8 @@
     "cta": "Jetzt entdecken",
     "images": [
       "hero",
-      "wohnen",
-      "regal"
+      "Hero_desktop_1_1",
+      "Hero_desktop_1_2"
     ]
   },
   "intro": {
@@ -36,9 +36,9 @@
     "title": "Die Form der Ruhe",
     "text": "Ganz ohne offene Flamme oder Kabel verströmt der Calm Triangle seinen Duft kontinuierlich und unaufdringlich. Ob auf dem Regal, dem Sideboard oder dem Tisch – er ordnet den Raum optisch wie atmosphärisch, ohne sich in den Vordergrund zu drängen.",
     "images": [
-      "regal",
-      "wohnen",
-      "atelier"
+      "produktbild_1",
+      "produktbild_1_3",
+      "produktbild_1_4"
     ],
     "subtitle": "Ruhe durch Design",
     "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Calm Triangle schafft Raum für das Wesentliche."
@@ -67,8 +67,8 @@
     "specs": "12 cm hoch · 400 g · bis zu 24 Wochen Duft",
     "gallery": [
       "produkt",
-      "detail",
-      "wohnen"
+      "produkt_1",
+      "Nahaufnahme_2"
     ]
   },
   "banner": {

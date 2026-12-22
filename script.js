@@ -3,6 +3,21 @@ const $$ = s => document.querySelectorAll(s);
 const calm = false;
 let gallery = ['produkt', 'detail', 'wohnen'], index = 0;
 
+// Wird ein .jpg nicht gefunden, wird automatisch .jpeg probiert
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (img.tagName !== 'IMG') return;
+
+  const source = img.parentElement.querySelector('source');
+  const mobile = source && matchMedia(source.media).matches;
+  const el = mobile ? source : img;
+  const attr = mobile ? 'srcset' : 'src';
+
+  const alt = el.getAttribute(attr);
+  const neu = alt.replace(/\.jpg$/, '.jpeg');
+  if (neu !== alt) el.setAttribute(attr, neu);
+}, true);
+
 function render(data) {
   const get = path => path.split('.').reduce((o, k) => o?.[k], data);
   $$('[data-t]').forEach(el => el.innerHTML = get(el.dataset.t) ?? el.innerHTML);

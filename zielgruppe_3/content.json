@@ -4,14 +4,14 @@
     "title": "Prada <br>Calm Triangle DRIVE",
     "cta": "Jetzt entdecken",
     "images": [
-      "hero",
       "Hero_desktop_1_1",
-      "Hero_desktop_1_2"
+      "Hero_desktop_1_2",
+      "Hero_desktop_3"
   ],
     "mobileImages": [
-        "hero-mobile",
         "Hero_mobile_1_1",
-        "Hero_mobile_1_2"
+        "Hero_mobile_1_2",
+        "Hero_mobile_1_3"
 ]
   
 },
@@ -43,8 +43,8 @@
     "text": "Ganz ohne Clip und ohne Band haftet der Calm Triangle Drive per Magnet dort, wo der Innenraum es zulässt. Er verströmt seinen Duft unaufdringlich und begleitet jede Fahrt, ohne sich in den Vordergrund zu drängen.",
     "images": [
       "produktbild_1",
-      "produktbild_1_3",
-      "produktbild_1_4"
+      "produktbild_1_2",
+      "produktbild_1_3"
     ],
     "subtitle": "Ruhe durch Design",
     "subtext": "Klare Form, matte Oberfläche und ein ruhiger Duft. Mattschwarzer Duftkern, silbernes Dreieck und ein Magnet an der Unterseite: Calm Triangle Drive schafft Ruhe auf kleinstem Raum."
@@ -74,7 +74,7 @@
     "gallery": [
       "produkt",
       "produkt_1",
-      "Nahaufnahme_2"
+      "produkt_3"
     ]
   },
   "banner": {
